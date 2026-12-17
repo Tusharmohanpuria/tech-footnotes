@@ -1,0 +1,19 @@
+:root{--bg:#0f1c2e;--ink:#f6f1e6;--soft:#c9d3e0;--mark:#ffb21a;--line:#2b3d55}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.0625rem/1.65 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+main,footer{max-width:40rem;margin:0 auto;padding:0 1.5rem}
+main{padding-top:clamp(2.5rem,9vw,6rem)}
+.logo{width:5.5rem;height:5.5rem;border-radius:50%;display:block;margin-bottom:1.75rem;border:1px solid var(--line)}
+h1{font-size:clamp(2.1rem,7vw,3.1rem);line-height:1.1;letter-spacing:-.02em;margin:0 0 .75rem}
+h1 span{color:var(--mark)}
+h2{font-size:1.2rem;margin:2.25rem 0 .4rem}
+p,ul{margin:0 0 1rem;color:var(--soft)}
+.lead{font-size:1.2rem;color:var(--ink)}
+ul{padding-left:1.2rem}
+a{color:var(--mark);text-underline-offset:.2em}
+a:focus-visible{outline:3px solid var(--mark);outline-offset:3px;border-radius:2px}
+.links{display:flex;flex-wrap:wrap;gap:.75rem;list-style:none;padding:0;margin:2rem 0}
+.links a{display:block;padding:.6rem 1.1rem;border:1px solid var(--line);border-radius:.5rem;color:var(--ink);text-decoration:none}
+.links a:hover{border-color:var(--mark)}
+footer{margin-top:3.5rem;padding-top:1.25rem;padding-bottom:2.5rem;border-top:1px solid var(--line);font-size:.95rem}
+footer p{margin:0}
